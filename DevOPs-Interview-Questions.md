@@ -28,6 +28,12 @@
 
 ![image](https://github.com/user-attachments/assets/b561afa4-9ecd-47be-a876-196156b9a41a)
 
+Difference between Git and Azure Repos
+
+Git is a version control system, while Azure Repos is a platform built on top of Git that provides hosted Git repositories and additional features for managing code and collaborating on projects within the Azure DevOps ecosystem
+
+Git is a version control system, while Azure Repos is a platform built on top of Git that provides hosted Git repositories and additional features for managing code and collaborating on projects within the Azure DevOps ecosystem
+
 
 
 
